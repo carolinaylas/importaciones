@@ -1,0 +1,66 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fff0f5; /* rosado muy suave */
+  text-align: center;
+}
+
+header {
+  background: #ff66b2; /* rosa fuerte */
+  color: white;
+  padding: 20px;
+}
+
+.hero img {
+  width: 100%;
+  max-width: 600px;
+  margin: 20px auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.formulario {
+  background: white;
+  max-width: 400px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, button {
+  padding: 10px;
+  font-size: 16px;
+}
+
+button {
+  background: #ff66b2; /* rosa */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ff3385; /* rosa más oscuro */
+}
+
+.instagram {
+  margin: 30px 0;
+}
+
+.instagram h2 {
+  color: #ff3385;
+  margin-bottom: 10px;
+}
+
+.instagram-media {
+  /* lo que Instagram provee ya controla bastante, aquí puedes añadir estilos extra si quieres */
+}
